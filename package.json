@@ -1,0 +1,9 @@
+{
+  "name": "buku-tamu-wifi",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Mencatat tamu yang tersambung ke Wi-Fi rumah dan menjawab pertanyaan lewat bot Telegram",
+  "engines": { "node": ">=22.13" },
+  "scripts": { "start": "node --no-warnings src/index.js", "test": "node --no-warnings --test \"uji/*.test.js\"" }
+}
